@@ -1,0 +1,36 @@
+================================================================================
+DIABETES PREDICTION MODEL - FINAL EVALUATION REPORT
+================================================================================
+
+Training Date: 2026-03-24 21:42:57
+Dataset: diabetesdataset-medicalrecords.csv
+Total Samples: 1168
+Features Used: 20
+
+BEST MODEL RESULTS
+----------------------------------------
+Model: Random Forest
+Accuracy: 0.7607
+Precision: 0.6364
+Recall: 0.7000
+F1-Score: 0.6667
+AUC-ROC: 0.8412
+
+ALL MODELS COMPARISON
+----------------------------------------
+              Model  Accuracy  Precision  Recall  F1-Score  AUC-ROC
+Logistic Regression  0.726496   0.583333  0.7000  0.636364 0.843182
+      Random Forest  0.760684   0.636364  0.7000  0.666667 0.841153
+  Gradient Boosting  0.752137   0.641026  0.6250  0.632911 0.840422
+                SVM  0.730769   0.580952  0.7625  0.659459 0.839123
+
+CLASSIFICATION REPORT - BEST MODEL
+----------------------------------------
+              precision    recall  f1-score   support
+
+Non-Diabetic       0.84      0.79      0.81       154
+    Diabetic       0.64      0.70      0.67        80
+
+    accuracy                           0.76       234
+   macro avg       0.74      0.75      0.74       234
+weighted avg       0.77      0.76      0.76       234

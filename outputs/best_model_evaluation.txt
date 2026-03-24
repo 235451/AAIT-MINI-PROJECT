@@ -1,0 +1,37 @@
+============================================================
+BEST MODEL EVALUATION REPORT
+============================================================
+
+Model: Gradient Boosting
+Training Date: 2026-03-24 21:04:23
+
+PERFORMANCE METRICS:
+----------------------------------------
+Accuracy:  0.7863
+Precision: 0.6875
+Recall:    0.6875
+F1-Score:  0.6875
+AUC-ROC:   0.8514
+
+CROSS-VALIDATION SCORES:
+----------------------------------------
+5-Fold CV Mean: 0.7581
+5-Fold CV Std:  0.0306
+
+CLASSIFICATION REPORT:
+----------------------------------------
+              precision    recall  f1-score   support
+
+Non-Diabetic       0.84      0.84      0.84       154
+    Diabetic       0.69      0.69      0.69        80
+
+    accuracy                           0.79       234
+   macro avg       0.76      0.76      0.76       234
+weighted avg       0.79      0.79      0.79       234
+
+CONFUSION MATRIX:
+----------------------------------------
+True Negatives:  129
+False Positives: 25
+False Negatives: 25
+True Positives:  55
