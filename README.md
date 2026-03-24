@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Based Medical Analytics - Diabetes Risk Prediction
 
 ## Project Overview
@@ -53,3 +54,7 @@ Diabetes is a chronic disease affecting millions worldwide. Early detection can 
 ```bash
 git clone https://github.com/yourusername/AAIT-Capstone-Project.git
 cd AAIT-Capstone-Project
+=======
+# AAIT-MINI-PROJECT
+# 👨‍💻 About the Author  **Mahesh Kaparapu**   *Student ID: 23/5451*   *Data Analytics Fresher | AI Enthusiast*  Hi! I'm Mahesh, a passionate data analytics student at AAIT with a keen interest in building AI solutions for real-world problems, especially in healthcare. 
+>>>>>>> 2758d975ce8abfddad87f02333bb2c0aa45e5042
